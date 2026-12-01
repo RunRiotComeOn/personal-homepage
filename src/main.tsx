@@ -1,7 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 const playing = /\/play-atlas(?:\/|\/index\.html)?$/.test(window.location.pathname) || new URLSearchParams(window.location.search).get('play') === '1';
-document.title = playing ? 'Play Atlas — Yixu’s Ocean' : 'Yixu Huang — AI Researcher';
+document.title = playing ? 'Play Atlas — Yixu’s Ocean' : 'Yixu Huang -- Homepage';
 const { default: App } = playing
   ? await import('./App.tsx')
   : await import('./Portfolio.tsx');

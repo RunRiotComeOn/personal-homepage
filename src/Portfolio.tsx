@@ -281,22 +281,16 @@ function App() {
               <p>
                 I am an undergraduate student at{' '}
                 <strong className="blue-underline">Fudan University</strong>,
-                studying Data Science and Big Data Technology. My research
-                interests span{' '}
-                <span className="blue-underline">large language models</span>,{' '}
-                <span className="blue-underline">multimodal intelligence</span>,{' '}
-                <span className="blue-underline">agentic systems</span>, and{' '}
-                <span className="blue-underline">game AI</span>.
+                studying Data Science and Big Data Technology. I am currently working under{' '}
+                <a href="https://jiaqima.github.io/" target="_blank" rel="noreferrer">
+                  Prof. Jiaqi W. Ma
+                </a>{' '}
+                at UIUC.
               </p>
               <Dialog.Root>
                 <p>
-                  I am currently working under{' '}
-                  <a href="https://jiaqima.github.io/" target="_blank" rel="noreferrer">
-                    Prof. Jiaqi W. Ma
-                  </a>{' '}
-                  at UIUC. I&apos;m broadly interested in{' '}
-                  <span className="blue-underline">continual learning agents</span>{' '}
-                  that can interact with digital and physical worlds.{' '}
+                  I study language agents that venture into the real world,
+                  learn through interaction, and keep growing with every experience.{' '}
                   <Dialog.Trigger asChild>
                     <button className="sop-video-tag" type="button" aria-label="Curious about my research interests? Watch my 3-min SOP video">
                       <Play size={11} fill="currentColor" aria-hidden="true" />

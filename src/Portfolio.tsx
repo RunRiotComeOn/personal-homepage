@@ -282,14 +282,14 @@ function App() {
                 I am an undergraduate student at{' '}
                 <strong className="blue-underline">Fudan University</strong>,
                 studying Data Science and Big Data Technology. I am currently working under{' '}
-                <a href="https://jiaqima.github.io/" target="_blank" rel="noreferrer">
+                <a className="blue-underline" href="https://jiaqima.github.io/" target="_blank" rel="noreferrer">
                   Prof. Jiaqi W. Ma
                 </a>{' '}
                 at UIUC.
               </p>
               <Dialog.Root>
                 <p>
-                  I study language agents that venture into the real world,
+                  I study <span className="blue-underline">language agents</span> that venture into the real world,
                   learn through interaction, and keep growing with every experience.{' '}
                   <Dialog.Trigger asChild>
                     <button className="sop-video-tag" type="button" aria-label="Curious about my research interests? Watch my 3-min SOP video">

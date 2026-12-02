@@ -609,7 +609,7 @@ function App() {
             <ArrowUpRight size={19} />
           </a>
         </section>
-        <VisitorMap widgetSrc="https://mapmyvisitors.com/map.js?d=yEdpSewF8c_nFzfsO4OGZvJbAFg-bTT7bLDFljnziUU&cl=ffffff&w=a" />
+        <VisitorMap widgetSrc="https://mapmyvisitors.com/map.js?d=yEdpSewF8c_nFzfsO4OGZvJbAFg-bTT7bLDFljnziUU&cl=ffffff&w=a&t=tt" />
       </main>
 
       <footer>

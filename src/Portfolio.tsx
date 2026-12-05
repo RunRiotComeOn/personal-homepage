@@ -372,12 +372,13 @@ function App() {
         <section className="principles-section" id="principles">
           <p className="principles-label">RESEARCH IDEAL</p>
           <blockquote>
-            <span>The simpler, the better.</span>
-            Make the problem simple, until it can&apos;t be simpler.
+            <span>I believe the world runs on a surprisingly small set of principles,</span>
+            each taking different forms across problems and fields.
           </blockquote>
           <p className="principles-note">
-            Clarity is not a shortcut. It is the result of understanding a
-            problem well enough to remove everything that does not matter.
+            Our task is to peel away the noise, layer by layer, until the problem
+            can be made no simpler. What remains often reveals a familiar
+            principle—one we have encountered elsewhere, now offering a way forward.
           </p>
         </section>
 

@@ -408,8 +408,14 @@ function App() {
 
         <section className="content-section publications-section" id="publications">
           <SectionHeading eyebrow="02 / SELECTED WORK">
-            Publications
+            Selected Publications
           </SectionHeading>
+          <p style={{ fontSize: '13px', color: 'var(--muted)', margin: '-12px 0 28px', lineHeight: 1.6 }}>
+            For a full list, see{' '}
+            <a href="https://scholar.google.com/citations?user=ZBJHQB0AAAAJ&hl=en&oi=sra" target="_blank" rel="noreferrer" className="blue-underline">
+              Google Scholar
+            </a>.
+          </p>
 
           <div className="publication-list">
             {publications.map((publication, index) => (
